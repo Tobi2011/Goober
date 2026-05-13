@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "goober-core"
+version = "0.1.0"
+description = "Shared core library for goober-platform"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn>=0.30.0",
+    "aiosqlite>=0.20.0",
+    "aiohttp>=3.10.0",
+    "pydantic>=2.8.0",
+    "pydantic-settings>=2.4.0",
+    "python-jose[cryptography]>=3.3.0",
+    "bcrypt>=4.2.0",
+    "apscheduler>=3.10.0",
+    "psutil>=6.0.0",
+    "slowapi>=0.1.9",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["core*"]
